@@ -1,140 +1,399 @@
-body {
-	background-image: linear-gradient(213.3deg, rgba(252, 225, 208, 1) 30%, rgb(255, 209, 232) 55.7%, rgb(255, 202, 202) 81.8%);
+/* =========================
+   GLOBAL DARK THEME
+========================= */
+
+html,
+body{
+    margin:0;
+    padding:0;
+    min-height:100%;
+    overflow-x:hidden;
+
+    font-family:'Poppins',sans-serif;
+
+    background:
+    radial-gradient(circle at top left,
+    rgba(37,99,235,0.18),
+    transparent 350px),
+
+    radial-gradient(circle at bottom right,
+    rgba(124,58,237,0.18),
+    transparent 350px),
+
+    linear-gradient(
+    135deg,
+    #050816 0%,
+    #081121 35%,
+    #0a1020 65%,
+    #050816 100%
+    ) !important;
+
+    color:white !important;
 }
 
-.card {
-	background: transparent !important;
+/* =========================
+   GRID BACKGROUND
+========================= */
+
+.background-grid{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+
+    background-size:40px 40px;
+
+    z-index:-1;
 }
 
-#time_quanta {
-	background-image: linear-gradient(to left, rgb(255, 241, 241), rgb(205, 229, 255));
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section{
+    padding-top:40px;
+    margin-bottom:60px;
 }
 
-.gantt-box {
-	position: relative;
-	border: 3px solid #73AD21;
-	height: 5px;
-	padding: 50px;
-	text-align: center;
+.neon-title{
+    color:white !important;
+
+    text-shadow:
+    0 0 15px rgba(99,102,241,0.45),
+    0 0 35px rgba(139,92,246,0.30);
+
+    font-weight:800;
 }
 
-.gantt-box-left {
-	position: absolute;
-	left: 0;
-	margin-left: 3px;
-	bottom: 0;
+.subtitle{
+    color:#94a3b8 !important;
+    font-size:20px;
 }
 
-.gantt-box-right {
-	position: absolute;
-	right: 0;
-	bottom: 0;
-	margin-right: 3px;
+/* =========================
+   STATUS BADGE
+========================= */
+
+.status-badge{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:10px 24px;
+
+    border-radius:999px;
+
+    background:rgba(16,185,129,0.10);
+
+    border:1px solid rgba(16,185,129,0.35);
+
+    color:#34d399 !important;
+
+    font-size:14px;
+    font-weight:700;
+
+    letter-spacing:2px;
 }
 
-#time_quanta {
-	width: auto;
+/* =========================
+   CARDS
+========================= */
+
+.card,
+.dashboard-card{
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(15,23,42,0.96),
+    rgba(10,15,30,0.98)
+    ) !important;
+
+    border:1px solid rgba(255,255,255,0.06) !important;
+
+    border-radius:28px !important;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,0.45),
+    0 0 25px rgba(99,102,241,0.08);
+
+    backdrop-filter:blur(14px);
 }
 
-#start_btn {
-	background-color: hsl(125, 100%, 37%);
-	transition: opacity 0.15s ease-in-out, color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
-	color: aliceblue;
+/* =========================
+   INPUTS
+========================= */
+
+.form-control,
+.form-select{
+
+    background:#0f172a !important;
+
+    border:1px solid rgba(255,255,255,0.08) !important;
+
+    color:white !important;
+
+    height:58px;
+
+    border-radius:16px !important;
+
+    padding:14px 18px !important;
+
+    font-size:16px !important;
 }
 
-#start_btn:hover {
-	opacity: 0.8;
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#6366f1 !important;
+
+    box-shadow:
+    0 0 0 3px rgba(99,102,241,0.18) !important;
 }
 
-#drop_btn {
-	background-color: hsl(124, 97%, 34%);
-	transition: opacity 0.15s ease-in-out, color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
-	color: aliceblue;
+::placeholder{
+    color:#94a3b8 !important;
 }
 
-#drop_btn:hover {
-	opacity: 0.8;
+/* =========================
+   PROFESSIONAL BUTTONS
+========================= */
+
+.btn{
+
+    border:none !important;
+
+    border-radius:16px !important;
+
+    height:56px;
+
+    padding:0 28px !important;
+
+    font-weight:700 !important;
+
+    font-size:17px !important;
+
+    transition:all 0.25s ease !important;
 }
 
-#vis_btn {
-	background-color: hsl(273, 100%, 66%);
-	transition: opacity 0.15s ease-in-out, color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
-	color: aliceblue;
+.btn:hover{
+    transform:translateY(-2px);
 }
 
-#vis_btn:hover {
-	opacity: 0.8;
+/* ADD PROCESS */
+
+.cyber-btn-primary{
+
+    background:
+    linear-gradient(
+    135deg,
+    #2563eb,
+    #4f46e5
+    ) !important;
+
+    color:white !important;
+
+    box-shadow:
+    0 8px 20px rgba(37,99,235,0.35);
 }
 
-.cpu {
-	background: url('../images/cpu.png') no-repeat;
-	background-size: cover;
-	width: 120px;
-	height: 120px;
-	margin: 20px;
+/* CLEAR */
+
+.cyber-btn-danger{
+
+    background:
+    linear-gradient(
+    135deg,
+    #ef4444,
+    #dc2626
+    ) !important;
+
+    color:white !important;
+
+    box-shadow:
+    0 8px 20px rgba(239,68,68,0.35);
 }
 
-.readyqueue {
-	background: url('../images/fast-time.png') no-repeat;
-	background-size: contain;
-	height: 120px;
-	width: 120px;
+/* START */
+
+.cyber-btn-success{
+
+    background:
+    linear-gradient(
+    135deg,
+    #10b981,
+    #059669
+    ) !important;
+
+    color:white !important;
+
+    box-shadow:
+    0 8px 20px rgba(16,185,129,0.35);
 }
 
-/* .completedqueue
-{
-	background: url('../images/checked.png') no-repeat;
-	background-size: contain;
-	margin: 20px 0 20px 0px;
-	height: 100px;
-	width: 100px;
-} */
-.fitem {
-	display: flex;
-	/* border: 2px solid #73AD21; */
-	width: 120px;
-	height: 120px;
-	/* margin: 20px; */
-	justify-content: center;
-	align-items: center;
+/* =========================
+   TABLE
+========================= */
+
+.table{
+    overflow:hidden;
+    border-radius:20px;
 }
 
-.flexible {
-	display: flex;
-	height: 100%;
-	width: 100%;
+.table thead{
+    background:#111827 !important;
 }
 
-.triangle {
-	width: 0px;
-	height: 0px;
-	position: absolute;
-	top: 0px;
-	right: 0px;
-	z-index: 4;
-	border-width: 0 80px 80px 0;
-	border-style: solid;
-	background-color: #e6e7e8;
-	display: block;
-	/*border-radius:3px 0 0 0;*/
-	border-color: transparent #fff transparent #fff;
+.table thead th{
+    color:#f8fafc !important;
+    border:none !important;
+    padding:20px !important;
 }
 
-.logo {
-	position: absolute;
-	top: 3px;
-	right: 10px;
-	z-index: 5;
+.table tbody tr{
+    background:#0f172a !important;
 }
 
-@media only screen and (max-width: 600px) {
-	.triangle {
-		border-width: 0 65px 50px 0;
-	}
+.table tbody tr:hover{
+    background:#172033 !important;
 }
 
-@media only screen and (min-width: 768px) {
-	.triangle {
-		border-width: 0 80px 80px 0;
-	}
+.table td{
+    color:#e2e8f0 !important;
+    border-color:rgba(255,255,255,0.04) !important;
+}
+
+/* =========================
+   METRIC CARDS
+========================= */
+
+.metric-card{
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(15,23,42,0.95),
+    rgba(10,15,30,0.98)
+    ) !important;
+
+    border-radius:24px;
+
+    padding:30px;
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    text-align:center;
+}
+
+.metric-card h1{
+    font-size:52px;
+    font-weight:800;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .neon-title{
+        font-size:42px !important;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+}
+
+/* =========================
+   FORCE ALL TEXT WHITE
+========================= */
+
+body,
+p,
+span,
+div,
+label,
+small,
+strong,
+td,
+th,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    color:#ffffff !important;
+}
+
+/* Section headings */
+
+.section-title,
+.card-title,
+.process-title{
+    color:#ffffff !important;
+}
+
+/* Process Queue text */
+
+#process_table,
+#process_table td,
+#process_table th{
+    color:#ffffff !important;
+}
+
+/* Gantt chart */
+
+#gantt_chart,
+#gantt_chart *{
+    color:#ffffff !important;
+}
+
+/* Live execution section */
+
+#live_cpu,
+#live_cpu *{
+    color:#ffffff !important;
+}
+
+/* Metrics */
+
+.metric-card,
+.metric-card *{
+    color:#ffffff !important;
+}
+
+/* Bootstrap muted override */
+
+.text-muted{
+    color:#cbd5e1 !important;
+}
+
+/* Paragraph soft white */
+
+.subtitle,
+.description{
+    color:#d1d5db !important;
+}
+
+/* Prevent faded text */
+
+.card,
+.card *{
+    opacity:1 !important;
+}
+
+/* Fix icons */
+
+i{
+    color:white !important;
 }
